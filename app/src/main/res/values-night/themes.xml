@@ -1,0 +1,16 @@
+<resources>
+    <!-- Material 3 theme -->
+    <style name="Theme.InteriorPlannerAR" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Keep this; the rest is optional -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- If you want custom brand colors in XML, you can keep these M3-safe attrs.
+             DO NOT use *Variant attrs in M3. -->
+        <!--
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        -->
+    </style>
+</resources>
